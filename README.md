@@ -350,8 +350,8 @@ The app integrates the Aevum integration library shipped with the **official Aev
 
 ### Before you submit
 
-- **Commit first.** At the time of writing, the working tree has uncommitted changes (including `contracts/src/InvoiceEscrow.sol` and the invoice UI, which are new files). The deployed contracts match this exact tree, so commit it and push to `https://github.com/Ipan8/aevum-invoice-escrow` — the resulting commit is the "exact commit deployed". Do not submit with a dirty tree.
-- Pushing to `main` redeploys the Vercel demo automatically, so the live demo will then show the new "Aevum Invoice Escrow" title.
+- **Submit from a clean tree.** The code deployed on Aevum testnet and shown in the live demo is committed on `main`. Do not submit with uncommitted changes — commit and push first, so the repo, the deployed contracts, and the submission all match.
+- Pushing to `main` redeploys the Vercel demo automatically. The live demo already shows the "Aevum Invoice Escrow" title.
 - Submit on DoraHacks before **11 Dec 2026, 15:00 WIB** with the repo link, the live demo URL, and the demo video.
 
 Read the official rules on the DoraHacks challenge page. They win over anything here.
